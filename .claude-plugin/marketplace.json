@@ -1,0 +1,17 @@
+{
+  "name": "getprojects-skills",
+  "owner": {
+    "name": "GetProjects",
+    "url": "https://getprojects.org/"
+  },
+  "metadata": {
+    "description": "Free Claude Code skills for CS students: viva prep, project reports, pytest tests, commit messages and README polish."
+  },
+  "plugins": [
+    {
+      "name": "campus-dev-skills",
+      "source": "./plugins/campus-dev-skills",
+      "description": "Five student-friendly Claude Code skills and a code-mentor subagent for final-year projects."
+    }
+  ]
+}

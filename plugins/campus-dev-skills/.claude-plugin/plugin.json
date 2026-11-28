@@ -1,0 +1,14 @@
+{
+  "name": "campus-dev-skills",
+  "displayName": "Campus Dev Skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills for CS students: viva prep, project report outlines, pytest test writing, conventional commit messages and README polish, plus a code-mentor subagent.",
+  "author": {
+    "name": "Pardeep Patel",
+    "url": "https://getprojects.org/"
+  },
+  "homepage": "https://getprojects.org/claude-code-skills-plugins-pack-python/",
+  "repository": "https://github.com/GetProjectsIdea/Claude-Code-Skills-Plugins-Pack-Python",
+  "license": "MIT",
+  "keywords": ["skills", "students", "final-year-project", "viva", "pytest", "readme", "education"]
+}

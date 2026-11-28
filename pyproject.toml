@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-code-skillpack"
+version = "1.0.0"
+description = "Installable Claude Code skills pack and plugin manifest with a local Python validator, context budget and trigger-eval harness."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Pardeep Patel" }]
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0"]
+keywords = ["claude code", "claude code skills", "agent skills", "plugins", "evals"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://getprojects.org/claude-code-skills-plugins-pack-python/"
+Source = "https://github.com/GetProjectsIdea/Claude-Code-Skills-Plugins-Pack-Python"
+
+[project.scripts]
+skillpack = "skillpack.cli:main"
+
+[tool.setuptools]
+packages = ["skillpack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

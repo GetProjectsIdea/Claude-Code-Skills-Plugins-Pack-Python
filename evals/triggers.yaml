@@ -1,0 +1,60 @@
+# Trigger evals for the campus-dev-skills plugin.
+# Each prompt is phrased the way a student would type it, without naming the skill.
+plugin: ../plugins/campus-dev-skills
+threshold: 0.9
+cases:
+  # viva-prep
+  - prompt: "My viva is on Monday. What questions will the external examiner ask about my Flask project?"
+    expect: viva-prep
+  - prompt: "Help me prepare for my project defence, give me likely questions with answers"
+    expect: viva-prep
+  - prompt: "What will the teacher ask during demo day for my attendance tracker?"
+    expect: viva-prep
+  - prompt: "viva voce preparation for my machine learning project please"
+    expect: viva-prep
+  # project-report
+  - prompt: "Write the abstract and introduction chapter for my final year project report"
+    expect: project-report
+  - prompt: "I need a synopsis for my college project, can you draft it from this code?"
+    expect: project-report
+  - prompt: "Create the literature survey and system design chapters of my black book"
+    expect: project-report
+  - prompt: "Draft the documentation chapter on testing for my project report"
+    expect: project-report
+  # pytest-writer
+  - prompt: "Add unit tests for utils.py using pytest"
+    expect: pytest-writer
+  - prompt: "My test coverage is low, write pytest cases for the edge cases in parser.py"
+    expect: pytest-writer
+  - prompt: "Create tests for the calculate_fee function"
+    expect: pytest-writer
+  - prompt: "write unittest style tests for my login module"
+    expect: pytest-writer
+  # readme-polish
+  - prompt: "Improve my README so recruiters understand the project"
+    expect: readme-polish
+  - prompt: "Review the README.md on my GitHub repo and fix missing sections"
+    expect: readme-polish
+  - prompt: "My GitHub profile project page looks empty, write a better readme"
+    expect: readme-polish
+  # slash commands (explicit invocation)
+  - prompt: "/campus-dev-skills:commit-message"
+    expect: commit-message
+  - prompt: "/viva-prep ./examples/attendance-tracker"
+    expect: viva-prep
+  # commit-message is manual-only: Claude must never auto-load it
+  - prompt: "Write a commit message for my staged changes"
+    expect: none
+  # unrelated prompts must not trigger any skill
+  - prompt: "What is the capital of France?"
+    expect: none
+  - prompt: "Explain the difference between TCP and UDP"
+    expect: none
+  - prompt: "Suggest a good laptop under 60000 rupees for coding"
+    expect: none
+  - prompt: "Translate good morning into Hindi"
+    expect: none
+  - prompt: "How do I reverse a linked list in C?"
+    expect: none
+  - prompt: "Plan my GATE exam study timetable for 3 months"
+    expect: none
